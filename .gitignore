@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.vscode/
+.env
+docs
+pip install colorama
+python main.py
